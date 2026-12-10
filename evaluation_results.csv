@@ -1,0 +1,9 @@
+mode,algorithm,requests,completed,avg_wait_s,p95_wait_s,max_wait_s,failed_boardings,eta_mae_s
+interfloor,nearest_car,500,500,86.11,273.61,390.02,0,78.6
+interfloor,liftsense,500,500,41.54,103.29,128.3,0,8.47
+up-peak,nearest_car,500,500,217.09,1312.44,3253.92,6688,134.38
+up-peak,liftsense,500,500,14.95,44.48,198.63,0,3.36
+down-peak,nearest_car,500,500,266.08,1428.27,1951.94,1705,92.58
+down-peak,liftsense,500,500,24.21,59.32,88.44,0,5.94
+random,nearest_car,500,500,85.44,249.05,342.49,0,77.67
+random,liftsense,500,500,50.79,126.88,167.65,0,7.98
